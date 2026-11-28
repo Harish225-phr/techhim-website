@@ -63,7 +63,7 @@ const CTASection = () => {
                 Start Your Project <ArrowRight size={16} />
               </Link>
               <a
-                href="mailto:tech.himtech@gmail.com"
+                href="mailto:harish@techhim.online"
                 className="glass-card glass-card-hover flex items-center gap-2 rounded-xl px-8 py-4 text-sm font-semibold text-foreground"
               >
                 <Mail size={16} className="text-primary" />

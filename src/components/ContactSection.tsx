@@ -42,7 +42,7 @@ const ContactSection = () => {
                 <h3 className="font-display text-lg font-semibold text-foreground">Email</h3>
               </div>
               <div className="space-y-1">
-                {["tech.himtech@gmail.com"].map((email) => (
+                {["harish@techhim.online"].map((email) => (
                   <a key={email} href={`mailto:${email}`} className="block text-sm text-muted-foreground hover:text-primary transition-colors">
                     {email}
                   </a>

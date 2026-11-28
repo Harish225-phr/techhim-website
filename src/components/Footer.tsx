@@ -52,11 +52,11 @@ const Footer = () => {
             <div className="grid grid-cols-2 gap-x-6 gap-y-2.5">
               {[
                 { label: "Home", path: "/" },
+                { label: "Harish Parihar (CEO)", path: "/harish-parihar" },
+                { label: "Software Solution Himachal", path: "/softwer-soltion-himachal" },
                 { label: "Services", path: "/services" },
                 { label: "Industries", path: "/industries" },
                 { label: "Portfolio", path: "/portfolio" },
-                { label: "Blog", path: "/blog" },
-                { label: "Careers", path: "/careers" },
                 { label: "About", path: "/about" },
                 { label: "Contact", path: "/contact" },
               ].map((link) => (
@@ -79,11 +79,11 @@ const Footer = () => {
             </h4>
             <div className="space-y-3">
               <a
-                href="mailto:tech.himtech@gmail.com"
+                href="mailto:harish@techhim.online"
                 className="group flex items-start gap-3 text-sm text-muted-foreground transition-colors hover:text-primary"
               >
                 <Mail size={16} className="mt-0.5 shrink-0 text-primary/70" />
-                tech.himtech@gmail.com
+                harish@techhim.online
               </a>
               <div className="flex items-start gap-3 text-sm text-muted-foreground">
                 <MapPin size={16} className="mt-0.5 shrink-0 text-primary/70" />

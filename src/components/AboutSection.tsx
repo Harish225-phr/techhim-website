@@ -42,16 +42,13 @@ const AboutSection = () => {
               </motion.div>
               <div>
                 <h3 className="mb-1 font-display text-2xl font-bold text-foreground">Harish Parihar</h3>
-                <span className="mb-4 inline-block text-sm font-medium text-primary">Founder</span>
+                <span className="mb-4 inline-block text-sm font-semibold text-primary">Founder & CEO</span>
                 <p className="mb-4 text-sm leading-relaxed text-muted-foreground">
-                  Harish Parihar, originally from the beautiful hills of Himachal Pradesh, is the founder of TechHim Solutions.
-                  With a deep passion for technology and innovation, he started this company with a clear vision — to help
-                  businesses of all sizes grow and succeed through powerful digital solutions.
+                  Harish Parihar, originally from the picturesque hills of Himachal Pradesh, is the Founder & CEO of TechHim Solutions.
+                  With relentless passion for cutting-edge software architecture, automation, and visionary leadership, he built TechHim to deliver high-impact digital solutions that accelerate business growth worldwide.
                 </p>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Under his leadership, TechHim Solutions has delivered impactful projects across web development,
-                  automation, and business systems. Harish believes in building long-term partnerships with clients
-                  and delivering solutions that truly make a difference in their growth journey.
+                  Under Harish Parihar's leadership as CEO, TechHim Solutions delivers premier web engineering, enterprise custom software, and AI-driven automation. He is deeply committed to empowering Himachal Pradesh and national enterprises with modern, world-class IT infrastructure.
                 </p>
               </div>
             </div>
