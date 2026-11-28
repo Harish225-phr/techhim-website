@@ -36,11 +36,10 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        scrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
           ? "glass-card border-b border-border/50 shadow-lg"
           : "bg-transparent border-b border-transparent"
-      }`}
+        }`}
     >
       <div className="container mx-auto flex items-center justify-between px-4 py-3.5 md:px-8">
         <Link to="/" className="flex items-center gap-2">
@@ -64,9 +63,8 @@ const Navbar = () => {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`relative rounded-lg px-3.5 py-2 font-body text-sm font-medium transition-colors ${
-                  isActive ? "text-primary" : "text-muted-foreground hover:text-foreground"
-                }`}
+                className={`relative rounded-lg px-3.5 py-2 font-body text-sm font-medium transition-colors ${isActive ? "text-primary" : "text-muted-foreground hover:text-foreground"
+                  }`}
               >
                 {link.label}
                 {isActive && (
@@ -109,11 +107,10 @@ const Navbar = () => {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`rounded-lg px-4 py-2.5 font-body text-base font-medium transition-colors ${
-                    location.pathname === link.path
+                  className={`rounded-lg px-4 py-2.5 font-body text-base font-medium transition-colors ${location.pathname === link.path
                       ? "bg-primary/10 text-primary"
                       : "text-muted-foreground hover:bg-muted hover:text-foreground"
-                  }`}
+                    }`}
                 >
                   {link.label}
                 </Link>
