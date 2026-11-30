@@ -61,13 +61,14 @@ const ContactSection = () => {
             {/* Map */}
             <div className="glass-card glow-border overflow-hidden rounded-2xl">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3420.5547733234606!2d76.80189!3d30.63917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fb0d26ef4a501%3A0x1234567890!2sMotiaz%20Royal%20Business%20Park!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3433.0405701980676!2d76.82214791119628!3d30.63281417452664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa36031d92865d861%3A0x3dfa2a8de182bc82!2sTechHim%20Solutions!5e0!3m2!1sen!2sin!4v1796030161880!5m2!1sen!2sin"
                 width="100%"
-                height="300"
+                height="320"
                 style={{ border: 0 }}
-                allowFullScreen=""
+                allowFullScreen={true}
                 loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
+                referrerPolicy="strict-origin-when-cross-origin"
+                title="TechHim Solutions Google Map Location"
               ></iframe>
             </div>
           </motion.div>
