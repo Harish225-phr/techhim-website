@@ -1,16 +1,46 @@
 import { motion } from "framer-motion";
-import { Mail, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, Send, Loader2, CheckCircle2 } from "lucide-react";
 import { useState } from "react";
+import { useToast } from "@/hooks/use-toast";
+
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxJqs0SR5jaLnloYm-0_CATlyrTX7_9EbByIzQq99WB3wcoqPtC9XNWFZxpzVs7nLQvRA/exec";
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const { toast } = useToast();
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 3000);
-    setFormData({ name: "", email: "", message: "" });
+    setIsSubmitting(true);
+
+    try {
+      await fetch(SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: {
+          "Content-Type": "text/plain;charset=utf-8"
+        },
+        body: JSON.stringify(formData)
+      });
+
+      setSubmitted(true);
+      toast({
+        title: "Message Sent Successfully!",
+        description: "Thank you for reaching out. We will get back to you shortly.",
+      });
+      setFormData({ name: "", email: "", message: "" });
+      setTimeout(() => setSubmitted(false), 5000);
+    } catch (error) {
+      toast({
+        title: "Submission Error",
+        description: "Something went wrong. Please try again or email us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -110,11 +140,16 @@ const ContactSection = () => {
             </div>
             <motion.button
               type="submit"
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-              className="gradient-btn flex w-full items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm"
+              disabled={isSubmitting}
+              whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
+              whileTap={{ scale: isSubmitting ? 1 : 0.98 }}
+              className="gradient-btn flex w-full items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm disabled:opacity-70 disabled:cursor-not-allowed"
             >
-              {submitted ? "Message Sent! ✓" : (
+              {isSubmitting ? (
+                <>Sending... <Loader2 size={16} className="animate-spin" /></>
+              ) : submitted ? (
+                <>Message Sent! <CheckCircle2 size={16} /></>
+              ) : (
                 <>Send Message <Send size={16} /></>
               )}
             </motion.button>
