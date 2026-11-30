@@ -12,6 +12,7 @@ import {
   Globe2, 
   Laptop, 
   Layers, 
+  Mail,
   MapPin, 
   PhoneCall, 
   Rocket, 
