@@ -14,7 +14,13 @@
   </url>
   <url>
     <loc>https://techhim.online/softwer-soltion-himachal</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://techhim.online/pay-per-call</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
   </url>

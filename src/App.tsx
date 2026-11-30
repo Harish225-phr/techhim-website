@@ -20,6 +20,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import HarishParihar from "./pages/HarishParihar";
 import SoftwareSolutionsHimachal from "./pages/SoftwareSolutionsHimachal";
+import PayPerCall from "./pages/PayPerCall";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -51,6 +52,7 @@ const App = () => {
               <Route path="/about" element={<About />} />
               <Route path="/harish-parihar" element={<HarishParihar />} />
               <Route path="/softwer-soltion-himachal" element={<SoftwareSolutionsHimachal />} />
+              <Route path="/pay-per-call" element={<PayPerCall />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="*" element={<NotFound />} />
             </Routes>

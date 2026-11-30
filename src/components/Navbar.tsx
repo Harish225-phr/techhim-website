@@ -9,6 +9,7 @@ const navLinks = [
   { label: "Home", path: "/" },
   { label: "Harish Parihar (CEO)", path: "/harish-parihar" },
   { label: "Himachal Solutions", path: "/softwer-soltion-himachal" },
+  { label: "Pay Per Call (USA)", path: "/pay-per-call" },
   { label: "Services", path: "/services" },
   { label: "Industries", path: "/industries" },
   { label: "Portfolio", path: "/portfolio" },
